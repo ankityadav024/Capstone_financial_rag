@@ -1,0 +1,56 @@
+# Virtual Environment
+venv/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook Cache
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Streamlit Cache
+.streamlit/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# FAISS Vector Database
+faiss_index/
+
+# Evaluation Results
+evaluation/evaluation_results.csv
+
+# Temporary Files
+*.tmp
+*.bak
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# HuggingFace Cache
+.cache/
+huggingface/
+
+# SQLite Databases
+*.db
+
+# Pytest Cache
+.pytest_cache/
+
+# Coverage Reports
+.coverage
+htmlcov/

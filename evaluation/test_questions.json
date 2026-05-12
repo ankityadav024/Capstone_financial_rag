@@ -1,0 +1,21 @@
+[
+  {
+    "question": "What are the carbon emission reduction targets mentioned in the reports?",
+    "ground_truth": "The reports discuss carbon emission reduction targets, sustainability goals and net zero ambitions."
+  },
+
+  {
+    "question": "What ESG risks are identified in the reports?",
+    "ground_truth": "The reports identify climate risks, governance risks, operational risks and sustainability challenges."
+  },
+
+  {
+    "question": "Compare the environmental strategies of Sasol and Pick n Pay.",
+    "ground_truth": "The companies discuss sustainability initiatives, carbon management and environmental strategies."
+  },
+
+  {
+    "question": "What governance practices are mentioned in the ESG reports?",
+    "ground_truth": "The reports mention ethical leadership, governance frameworks and sustainability governance."
+  }
+]
